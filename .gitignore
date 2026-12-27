@@ -5,3 +5,7 @@ venv/
 env/
 settings.json
 .DS_Store
+.venv/
+*.log*
+settings.json.*
+HANDOFF.md
